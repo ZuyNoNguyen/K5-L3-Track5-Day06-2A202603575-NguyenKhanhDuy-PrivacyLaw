@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,"Cần thiết để thực hiện thỏa thuận cung cấp dịch vụ đặt xe giữa khách và CaseCo theo Điều 19.1.d Luật 91/2025, đúng mục đích và tối thiểu."
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH,"Mục đích tiếp thị cần sự đồng ý riêng theo Điều 9 Luật 91/2025; khách chưa bật ô nên không có sự đồng ý hợp lệ để gửi SMS khuyến mãi."
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;DUNG_MUC_DICH,"Cần sự đồng ý riêng theo Điều 9 Luật 91/2025 nhưng ô bật sẵn là mặc định đồng ý, không hợp lệ theo Nghị định 356 Điều 6 và vượt mức tối thiểu."
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,TOI_THIEU;TRACH_NHIEM,"Phục vụ hoạt động của cơ quan nhà nước có thẩm quyền theo văn bản yêu cầu (Điều 19.1.c Luật 91/2025), chỉ cung cấp đúng phạm vi một chuyến."
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH;TRACH_NHIEM,"Hành vi mua bán dữ liệu cá nhân bị nghiêm cấm, sai mục đích thu thập ban đầu và không có cơ sở pháp lý theo Luật 91/2025."
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,"Không có cơ sở pháp lý để lưu dữ liệu sinh trắc học vô thời hạn sau khi chấm dứt hợp tác; vi phạm nguyên tắc lưu có thời hạn và tối thiểu hóa."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,TOI_THIEU;AN_TOAN,"Dữ liệu đã được gộp theo quận, không còn định danh từng cá nhân (đã ẩn danh) và phục vụ trực tiếp điều phối vận hành dịch vụ theo Điều 19.1.d."
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,DUNG_MUC_DICH;TOI_THIEU,"Xử lý trong tình huống khẩn cấp để bảo vệ tính mạng, sức khỏe của chủ thể dữ liệu theo Điều 19.1.a Luật 91/2025 khi khách bấm SOS."
